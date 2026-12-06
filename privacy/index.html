@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Do It – Privacy Policy</title>
+<style>
+  body { font: 16px/1.6 system-ui, sans-serif; max-width: 760px; margin: 2rem auto; padding: 0 1rem; color: #1b1b1f; }
+  h1 { font-size: 1.8rem; } h2 { margin-top: 2rem; font-size: 1.25rem; } h3 { font-size: 1.05rem; }
+  a { color: #3b5bdb; } .lang { float: right; } .updated { color: #555; }
+  @media (prefers-color-scheme: dark) { body { background: #121214; color: #e6e6ea; } a { color: #8da2ff; } .updated { color: #aaa; } }
+</style>
+</head>
+<body>
+<p class="lang"><a href="pt-BR.html">Português (Brasil)</a></p>
+<h1>Privacy Policy</h1>
+<p class="updated">Last updated: December 3, 2026</p>
+
+<p>This policy explains what the Do It task-list app (the "App") and its backend (together, the "Service") collect, why, who processes it, and the choices you have. It applies to the App on Android (Google Play and Amazon Appstore), iOS, macOS, Windows and Linux, and to the Do It integrations you choose to connect (Alexa, AI assistants, Obsidian). The Service is provided by Reinaldo Moreira, an individual ("we"), who is the controller of your personal data. Contact: <a href="mailto:rmsmaster2@gmail.com">rmsmaster2@gmail.com</a>.</p>
+
+<h2>1. Information we collect</h2>
+
+<h3>Account</h3>
+<p>You sign in with your Google account. We receive and store your email address, name and profile picture link from Google, and we create an account identifier. You can also set a profile name in the App.</p>
+
+<h3>Your content</h3>
+<p>The tasks, sections, notes, notebooks, labels, reminders, habits, saved views, saved places, comments and preferences you create are stored in your account on our backend and synced to your signed-in devices. When you share a section or notebook, its members can see its content, comments and activity, and the invitation stores the email address you invite. Your preferences (language, date and time format, theme and similar) are synced too.</p>
+
+<h3>Attachments</h3>
+<p>Files, photos, videos and voice recordings you attach to tasks or notes are uploaded to our storage and shown to you and to members of the shared section or notebook. The App uses the camera or microphone only when you choose to take a photo or record a voice note.</p>
+
+<h3>Location and places</h3>
+<p>If you turn on place reminders, the App asks for location access, including in the background, to tell when you arrive at or leave a place you saved. Your live position is evaluated on your device and is not sent to us. On Android, iOS and Windows (Microsoft Store version) the operating system watches your places, so reminders can fire while the App is closed; elsewhere they work while the App runs. A saved place (name, address, coordinates, radius) is stored in your account like your other content and is never shown to other users. You can switch location off in the App or in your system settings; the rest of the App works without it.</p>
+
+<h3>Place search and maps</h3>
+<p>When you search for an address, the text you type and, if you allowed location access, your device's position (to rank nearby results) are sent to the Photon geocoding service (photon.komoot.io). When you place or move the pin on the map, type coordinates or tap "My location", the pin's coordinates (for "My location", your device's position) are sent there to find the address. Map previews load map images from OpenStreetMap's tile servers (tile.openstreetmap.org) for the area shown. These requests carry no account identifier; those services receive your IP address under their own policies.</p>
+
+<h3>Voice input</h3>
+<p>Dictation uses your operating system's speech recognition. Depending on your device and settings, the system's provider (for example Google, Apple or Microsoft, with Windows "Online speech recognition") may process the audio in its cloud. Do It never receives your audio, only the resulting text in the field you dictate into.</p>
+
+<h3>AI brain dump (optional)</h3>
+<p>When the App organizes a brain dump with your device's built-in model, nothing leaves your device. If you add your own Google Gemini or Anthropic Claude API key, the text you organize, your section and label names, language, time zone and the current date and time are sent from your device directly to Google or Anthropic under your key and their terms (Gemini free-tier keys may let Google use the data to improve its products). Your key stays in your device's secure storage; we never receive the key or the text. Removing the key stops this.</p>
+
+<h3>Google Calendar (optional)</h3>
+<p>In Profile &gt; Integrations &gt; Google Calendar you can connect Google Calendar. Each device asks for access separately, and each option asks only when you turn it on:</p>
+<ul>
+<li><strong>Show calendar events</strong> (scopes <code>calendar.calendarlist.readonly</code> and <code>calendar.events.readonly</code>): the App lists your calendars so you can choose which to show, then reads their events from 7 days ago to about 3 months ahead and shows them read-only next to your tasks. It never changes these events.</li>
+<li><strong>Add tasks to a do-it calendar</strong> (scopes <code>calendar.app.created</code> and <code>calendar.calendarlist.readonly</code>): the App creates one calendar named "do-it" in your Google account and writes your dated tasks into it as events, updating or removing them when the tasks change. It cannot access your other calendars' events.</li>
+</ul>
+<p>Your device reads events directly from Google and keeps them only in a local cache on that device (calendar name and colour, event title, times, free/busy, location and link; no attendees or descriptions). Events are never sent to our servers, synced to your other devices, included in backups, shared with third parties, used for advertising or used to train AI models.</p>
+
+<h3>Google Drive backup (optional)</h3>
+<p>If you turn on backup (Profile &gt; Backup &gt; Connect Google Drive), the App saves a copy of your synced data (without attachments) as a file in your own Google Drive, either in a "backups" folder it creates (scope <code>drive.file</code>, which gives access only to files the App created) or in Drive's hidden app folder (scope <code>drive.appdata</code>), on demand or on the schedule you pick. The App does not read your other Drive files.</p>
+
+<h3>Google access tokens</h3>
+<p>Google access tokens are kept in your device's secure storage. On Amazon Fire devices and Android devices without Google Play services, the App exchanges and refreshes them through our server, which adds the App's Google client secret and passes the result back without storing it. Disconnecting an integration or signing out deletes the tokens and cached events from that device. The "do-it" calendar and Drive backup files stay in your Google account until you delete them. You can revoke access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+
+<h3>Limited Use</h3>
+<p>Do It's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. We use Google user data only to provide the calendar and backup features you turn on; we do not transfer it except as needed to provide those features, to comply with law, or as part of a merger or acquisition with notice; we do not use it for advertising; we do not use it to develop, improve or train generalized AI or machine-learning models; and no person reads it unless you ask us to (for support), it is needed for security or to comply with law.</p>
+
+<h3>Notifications</h3>
+<p>To wake the App when your data changes on another device or through an integration, we store your device's push token (Firebase Cloud Messaging on Android, Windows Push Notification Service on the Microsoft Store version) with your account. Reminders are scheduled on your device.</p>
+
+<h3>Crash reports</h3>
+<p>On Android, iOS and macOS the App sends crash and error reports to Google Firebase Crashlytics. They contain the error type, stack trace, device model, operating system, app version, a Firebase installation identifier and your account identifier, so a crash can be matched to a support request; they never contain your tasks, notes, titles, email or tokens.</p>
+
+<h3>Usage analytics (optional)</h3>
+<p>On Android, iOS and macOS the App sends a small set of usage events to Google Analytics for Firebase (for example "task created" or "search result opened", with flags such as whether a due date was set, never your content, names or search text), along with an app-instance identifier, device model, operating system, app version and a coarse location (such as country or region) that Google Analytics derives from the IP address of your device; Google states that Analytics does not log or store IP addresses. Analytics is not linked to your account and does not use any advertising identifier. It is on by default and you can turn it off at any time in Profile &gt; Privacy &gt; Share anonymous usage data; the choice applies to all your devices.</p>
+
+<h3>Feedback</h3>
+<p>If you send feedback from the App, we store your message, its category, your language and, if you leave the option checked, the app version and platform, linked to your account. Problem and Idea reports are also posted as public issues on GitHub (in our do-it-public repository), without your name, email or account identifier; the issue contains your message, your language and, if you left the option checked, the app version and platform. The App warns you before you send. Reports in the Other category stay private. Deleting your account cancels reports not yet posted; reports already posted stay, since they carry no identity, and we remove one on request (see section 4).</p>
+
+<h3>Integrations you connect</h3>
+<p>If you link the Alexa skill, Amazon sends your spoken requests to our skill service, which reads and changes your tasks for you; Amazon processes your voice under its own privacy notice. If you connect an AI assistant or the Obsidian plugin through the App's consent page, that app can read (and, unless you choose read-only, change) your tasks and notes, and what it does with them is governed by its provider. On Android 16 and later, Gemini can ask the App to add or list tasks; the App runs this on your device and returns the result to Gemini. You can disconnect Alexa in the Alexa app or in Profile &gt; Integrations &gt; Amazon Alexa, and AI assistants in Profile &gt; Integrations &gt; Add to your AI.</p>
+
+<h3>App updates</h3>
+<p>Versions not installed from an app store check for updates by downloading a small file from GitHub, which receives your IP address.</p>
+
+<h3>Technical logs</h3>
+<p>Our hosting providers keep request logs (such as IP address, time and error codes) for security and troubleshooting.</p>
+
+<h2>2. How we use information</h2>
+<ul>
+<li>To provide the Service: your account, sync across your devices, sharing, reminders, attachments and the integrations you turn on.</li>
+<li>To keep the Service secure and fix problems (crash reports, logs).</li>
+<li>To understand which features are used and improve them (usage analytics, if on; feedback).</li>
+<li>To answer your support and privacy requests.</li>
+</ul>
+<p>We do not sell your personal data, do not use it for advertising, and do not use your content to train AI models.</p>
+
+<h2>3. Who processes your data</h2>
+<p>We use these providers to run the Service on our behalf: Supabase (database, file storage, sign-in and server functions), PowerSync (sync), Google (sign-in; Firebase Crashlytics, Analytics and Cloud Messaging), Microsoft (Windows push notifications) and GitHub (update files; it also hosts the public issues that Problem and Idea feedback is posted as). Data also goes, only when you use the feature, to: Photon/komoot and OpenStreetMap (place search and maps), Google or Anthropic (AI with your own key), Google Calendar and Google Drive (your own account), Amazon (Alexa), the AI assistant or Obsidian plugin you connect, and the people you share a section or notebook with. We may disclose data when required by law, and in a merger or sale of assets after notice to you.</p>
+
+<h2>4. Retention and deletion</h2>
+<p>We keep your account data and content while your account exists. Items you delete go to Trash and are removed for good after 30 days. You can delete your account in the App at any time (Profile &gt; Account &gt; Delete account). This immediately and permanently deletes your sign-in, profile, preferences, tasks, notes, labels, reminders, saved views, places, attachments, comments, feedback not yet posted publicly, integrations and registered devices. Feedback already posted as a public GitHub issue stays there, since it carries no name, email or account identifier; to have one removed, write to <a href="mailto:rmsmaster2@gmail.com">rmsmaster2@gmail.com</a> with the issue link. Sections and notebooks you own that have another editor pass to their oldest editor, with the items you created in them, so collaborators keep their shared work. Copies in our routine backups are overwritten within 30 days. If you cannot open the App, request deletion at <a href="https://reinaldomoreira.github.io/do-it-public/delete-account/">reinaldomoreira.github.io/do-it-public/delete-account/</a>; we complete verified requests within 30 days. Crash reports are kept for 90 days by Firebase Crashlytics. Usage analytics event data is kept for the period set in our Google Analytics settings (at most 14 months); aggregated reports may be kept longer. Provider request logs are kept for the period each hosting provider sets.</p>
+
+<h2>5. Your rights and choices</h2>
+<p>Under the Brazilian LGPD and, where it applies, the GDPR and other laws, you may ask to access, correct, export, or delete your data, ask which providers process it, and withdraw consent. In the App you can export your data (Profile &gt; Backup: Export to file or to Google Drive, and Export files for your attachments), delete your account, turn usage analytics off, and revoke location, microphone, camera, Google and integration access. We provide copies of the feedback you sent on request. For anything else, write to <a href="mailto:rmsmaster2@gmail.com">rmsmaster2@gmail.com</a>.</p>
+
+<h2>6. International transfers</h2>
+<p>Our providers may process data outside your country, including in the United States. Where the law requires, we rely on appropriate safeguards such as the providers' standard contractual clauses.</p>
+
+<h2>7. Security</h2>
+<p>All data travels over encrypted connections (HTTPS). On our backend, access rules limit every row to its owner and the people it is shared with. Sign-in sessions and keys are kept in your device's secure storage. No method of transmission or storage is completely secure.</p>
+
+<h2>8. Children</h2>
+<p>The Service is a general productivity app and is not directed at children under 16. If we learn that we collected data from a child without the consent the law requires, we will delete it.</p>
+
+<h2>9. Changes</h2>
+<p>We will post any update on this page with a new "Last updated" date.</p>
+
+<h2>10. Contact</h2>
+<p>Reinaldo Moreira – <a href="mailto:rmsmaster2@gmail.com">rmsmaster2@gmail.com</a></p>
+</body>
+</html>

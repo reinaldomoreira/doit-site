@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Do It – Política de Privacidade</title>
+<style>
+  body { font: 16px/1.6 system-ui, sans-serif; max-width: 760px; margin: 2rem auto; padding: 0 1rem; color: #1b1b1f; }
+  h1 { font-size: 1.8rem; } h2 { margin-top: 2rem; font-size: 1.25rem; } h3 { font-size: 1.05rem; }
+  a { color: #3b5bdb; } .lang { float: right; } .updated { color: #555; }
+  @media (prefers-color-scheme: dark) { body { background: #121214; color: #e6e6ea; } a { color: #8da2ff; } .updated { color: #aaa; } }
+</style>
+</head>
+<body>
+<p class="lang"><a href="index.html">English</a></p>
+<h1>Política de Privacidade</h1>
+<p class="updated">Última atualização: 3 de dezembro de 2026</p>
+
+<p>Esta política explica o que o app de tarefas Do It (o "App") e seu backend (juntos, o "Serviço") coletam, por quê, quem processa esses dados e as escolhas que você tem. Ela vale para o App no Android (Google Play e Amazon Appstore), iOS, macOS, Windows e Linux, e para as integrações do Do It que você decidir conectar (Alexa, assistentes de IA, Obsidian). O Serviço é oferecido por Reinaldo Moreira, pessoa física ("nós"), que é o controlador dos seus dados pessoais. Contato: <a href="mailto:rmsmaster2@gmail.com">rmsmaster2@gmail.com</a>.</p>
+
+<h2>1. Informações que coletamos</h2>
+
+<h3>Conta</h3>
+<p>Você entra com sua conta Google. Recebemos e guardamos do Google seu e-mail, nome e o link da sua foto de perfil, e criamos um identificador de conta. Você também pode definir um nome de perfil no App.</p>
+
+<h3>Seu conteúdo</h3>
+<p>Tarefas, seções, notas, cadernos, etiquetas, lembretes, hábitos, visualizações salvas, locais salvos, comentários e preferências que você cria ficam guardados na sua conta no nosso backend e são sincronizados com os seus dispositivos conectados. Quando você compartilha uma seção ou um caderno, os membros veem o conteúdo, os comentários e a atividade, e o convite guarda o e-mail convidado. Suas preferências (idioma, formato de data e hora, tema e similares) também são sincronizadas.</p>
+
+<h3>Anexos</h3>
+<p>Arquivos, fotos, vídeos e gravações de voz que você anexa a tarefas ou notas são enviados ao nosso armazenamento e mostrados a você e aos membros da seção ou do caderno compartilhado. O App usa a câmera ou o microfone só quando você escolhe tirar uma foto ou gravar uma nota de voz.</p>
+
+<h3>Localização e locais</h3>
+<p>Se você ativar lembretes por local, o App pede acesso à localização, inclusive em segundo plano, para saber quando você chega ou sai de um local salvo. Sua posição em tempo real é avaliada no seu dispositivo e não é enviada para nós. No Android, no iOS e no Windows (versão da Microsoft Store) o sistema operacional monitora os seus locais, então os lembretes podem disparar com o App fechado; nas demais plataformas funcionam enquanto o App está aberto. Um local salvo (nome, endereço, coordenadas, raio) fica na sua conta como o resto do seu conteúdo e nunca é mostrado a outros usuários. Você pode desligar a localização no App ou nas configurações do sistema; o resto do App funciona sem ela.</p>
+
+<h3>Busca de locais e mapas</h3>
+<p>Quando você busca um endereço, o texto digitado e, se você permitiu o acesso à localização, a posição do dispositivo (para priorizar resultados próximos) são enviados ao serviço de geocodificação Photon (photon.komoot.io). Quando você coloca ou move o alfinete no mapa, digita coordenadas ou toca em "Onde estou", as coordenadas do alfinete (no caso de "Onde estou", a posição do dispositivo) são enviadas a esse serviço para encontrar o endereço. As prévias de mapa carregam imagens dos servidores do OpenStreetMap (tile.openstreetmap.org) para a área exibida. Essas requisições não levam identificador de conta; esses serviços recebem seu endereço IP conforme as próprias políticas.</p>
+
+<h3>Entrada por voz</h3>
+<p>O ditado usa o reconhecimento de fala do seu sistema operacional. Dependendo do dispositivo e das configurações, o provedor do sistema (por exemplo Google, Apple ou Microsoft, com o "Reconhecimento de fala online" do Windows) pode processar o áudio na nuvem dele. O Do It nunca recebe seu áudio, só o texto resultante no campo em que você dita.</p>
+
+<h3>Descarrego de ideias com IA (opcional)</h3>
+<p>Quando o App organiza um descarrego de ideias com o modelo embutido do dispositivo, nada sai do dispositivo. Se você adicionar sua própria chave de API do Google Gemini ou do Anthropic Claude, o texto que você organiza, os nomes das suas seções e etiquetas, o idioma, o fuso horário e a data e hora atuais são enviados do seu dispositivo diretamente ao Google ou à Anthropic, com a sua chave e sob os termos deles (chaves do nível gratuito do Gemini podem permitir que o Google use os dados para melhorar os produtos dele). Sua chave fica no armazenamento seguro do dispositivo; nunca recebemos a chave nem o texto. Remover a chave encerra esse envio.</p>
+
+<h3>Google Agenda (opcional)</h3>
+<p>Em Perfil &gt; Integrações &gt; Google Agenda você pode conectar o Google Agenda. Cada dispositivo pede acesso separadamente, e cada opção só pede quando você a ativa:</p>
+<ul>
+<li><strong>Mostrar eventos da agenda</strong> (escopos <code>calendar.calendarlist.readonly</code> e <code>calendar.events.readonly</code>): o App lista suas agendas para você escolher quais mostrar, depois lê os eventos de 7 dias atrás até cerca de 3 meses à frente e os mostra, só para leitura, ao lado das tarefas. Ele nunca altera esses eventos.</li>
+<li><strong>Adicionar tarefas a uma agenda do-it</strong> (escopos <code>calendar.app.created</code> e <code>calendar.calendarlist.readonly</code>): o App cria uma agenda chamada "do-it" na sua conta Google e grava nela as tarefas com data como eventos, atualizando ou removendo quando as tarefas mudam. Ele não acessa os eventos das suas outras agendas.</li>
+</ul>
+<p>Seu dispositivo lê os eventos diretamente do Google e os guarda só em um cache local nesse dispositivo (nome e cor da agenda, título, horários, livre/ocupado, local e link do evento; sem participantes nem descrições). Os eventos nunca são enviados aos nossos servidores, sincronizados com seus outros dispositivos, incluídos em backups, compartilhados com terceiros, usados para publicidade nem para treinar modelos de IA.</p>
+
+<h3>Backup no Google Drive (opcional)</h3>
+<p>Se você ativar o backup (Perfil &gt; Backup &gt; Conectar o Google Drive), o App salva uma cópia dos seus dados sincronizados (sem anexos) como um arquivo no seu próprio Google Drive, numa pasta "backups" criada por ele (escopo <code>drive.file</code>, que dá acesso só aos arquivos criados pelo App) ou na pasta oculta de app do Drive (escopo <code>drive.appdata</code>), quando você pede ou na frequência que escolher. O App não lê seus outros arquivos do Drive.</p>
+
+<h3>Tokens de acesso do Google</h3>
+<p>Os tokens de acesso do Google ficam no armazenamento seguro do dispositivo. Em dispositivos Amazon Fire e Android sem os serviços do Google Play, o App troca e renova esses tokens pelo nosso servidor, que acrescenta o segredo de cliente Google do App e devolve o resultado sem guardá-lo. Desconectar uma integração ou sair da conta apaga os tokens e os eventos em cache desse dispositivo. A agenda "do-it" e os arquivos de backup ficam na sua conta Google até você apagá-los. Você pode revogar o acesso a qualquer momento em <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+
+<h3>Uso Limitado</h3>
+<p>O uso e a transferência para qualquer outro app, pelo Do It, de informações recebidas das APIs do Google seguirão a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado. Usamos os dados de usuário do Google só para oferecer os recursos de agenda e backup que você ativa; não os transferimos, exceto quando necessário para oferecer esses recursos, para cumprir a lei ou numa fusão ou aquisição com aviso prévio; não os usamos para publicidade; não os usamos para desenvolver, melhorar ou treinar modelos gerais de IA ou aprendizado de máquina; e nenhuma pessoa os lê, a não ser que você peça (para suporte), seja necessário para segurança ou para cumprir a lei.</p>
+
+<h3>Notificações</h3>
+<p>Para acordar o App quando seus dados mudam em outro dispositivo ou por uma integração, guardamos o token de push do dispositivo (Firebase Cloud Messaging no Android, Windows Push Notification Service na versão da Microsoft Store) junto da sua conta. Os lembretes são agendados no próprio dispositivo.</p>
+
+<h3>Relatórios de falha</h3>
+<p>No Android, iOS e macOS o App envia relatórios de falhas e erros ao Google Firebase Crashlytics. Eles contêm o tipo do erro, o rastreamento da pilha, o modelo do dispositivo, o sistema operacional, a versão do App, um identificador de instalação do Firebase e o identificador da sua conta, para que uma falha possa ser relacionada a um pedido de suporte; nunca contêm suas tarefas, notas, títulos, e-mail ou tokens.</p>
+
+<h3>Estatísticas de uso (opcional)</h3>
+<p>No Android, iOS e macOS o App envia um pequeno conjunto de eventos de uso ao Google Analytics para Firebase (por exemplo "tarefa criada" ou "resultado de busca aberto", com marcadores como se havia data de vencimento, nunca seu conteúdo, nomes ou texto de busca), junto de um identificador da instalação do App, modelo do dispositivo, sistema operacional, versão do App e uma localização aproximada (como país ou região) que o Google Analytics deriva do endereço IP do seu dispositivo; o Google informa que o Analytics não registra nem armazena endereços IP. As estatísticas não são ligadas à sua conta e não usam identificador de publicidade. Ficam ligadas por padrão e você pode desligá-las a qualquer momento em Perfil &gt; Privacidade &gt; Compartilhar dados de uso anônimos; a escolha vale para todos os seus dispositivos.</p>
+
+<h3>Feedback</h3>
+<p>Se você enviar feedback pelo App, guardamos a mensagem, a categoria, seu idioma e, se você deixar a opção marcada, a versão do App e a plataforma, ligados à sua conta. Relatos de Problema e Ideia também são publicados como issues públicas no GitHub (no nosso repositório do-it-public), sem seu nome, e-mail ou id de conta; a issue contém sua mensagem, seu idioma e, se você deixou a opção marcada, a versão do App e a plataforma. O App avisa antes do envio. Relatos da categoria Outro continuam privados. Excluir a conta cancela relatos ainda não publicados; os já publicados ficam, por não terem identidade, e removemos um a pedido (veja a seção 4).</p>
+
+<h3>Integrações que você conecta</h3>
+<p>Se você vincular a skill da Alexa, a Amazon envia seus pedidos falados ao nosso serviço da skill, que lê e altera suas tarefas por você; a Amazon processa sua voz conforme o aviso de privacidade dela. Se você conectar um assistente de IA ou o plugin do Obsidian pela página de consentimento do App, esse app pode ler (e, se você não escolher só leitura, alterar) suas tarefas e notas, e o que ele faz com elas segue as regras do provedor dele. No Android 16 ou mais recente, o Gemini pode pedir ao App para adicionar ou listar tarefas; o App faz isso no dispositivo e devolve o resultado ao Gemini. Você pode desconectar a Alexa no app da Alexa ou em Perfil &gt; Integrações &gt; Amazon Alexa, e os assistentes de IA em Perfil &gt; Integrações &gt; Adicionar à sua IA.</p>
+
+<h3>Atualizações do App</h3>
+<p>Versões não instaladas por uma loja verificam atualizações baixando um pequeno arquivo do GitHub, que recebe seu endereço IP.</p>
+
+<h3>Registros técnicos</h3>
+<p>Nossos provedores de hospedagem guardam registros de requisições (como endereço IP, horário e códigos de erro) para segurança e diagnóstico.</p>
+
+<h2>2. Como usamos as informações</h2>
+<ul>
+<li>Para oferecer o Serviço: sua conta, a sincronização entre dispositivos, o compartilhamento, os lembretes, os anexos e as integrações que você ativa.</li>
+<li>Para manter o Serviço seguro e corrigir problemas (relatórios de falha, registros).</li>
+<li>Para entender quais recursos são usados e melhorá-los (estatísticas de uso, se ligadas; feedback).</li>
+<li>Para responder aos seus pedidos de suporte e de privacidade.</li>
+</ul>
+<p>Não vendemos seus dados pessoais, não os usamos para publicidade e não usamos seu conteúdo para treinar modelos de IA.</p>
+
+<h2>3. Quem processa seus dados</h2>
+<p>Usamos estes provedores para operar o Serviço em nosso nome: Supabase (banco de dados, armazenamento de arquivos, login e funções de servidor), PowerSync (sincronização), Google (login; Firebase Crashlytics, Analytics e Cloud Messaging), Microsoft (notificações push no Windows) e GitHub (arquivos de atualização; também hospeda as issues públicas em que o feedback de Problema e Ideia é publicado). Os dados também vão, só quando você usa o recurso, para: Photon/komoot e OpenStreetMap (busca de locais e mapas), Google ou Anthropic (IA com sua própria chave), Google Agenda e Google Drive (sua própria conta), Amazon (Alexa), o assistente de IA ou o plugin do Obsidian que você conectar, e as pessoas com quem você compartilha uma seção ou um caderno. Podemos divulgar dados quando a lei exigir e, numa fusão ou venda de ativos, após aviso a você.</p>
+
+<h2>4. Retenção e exclusão</h2>
+<p>Guardamos os dados da sua conta e seu conteúdo enquanto a conta existir. Itens que você apaga vão para a Lixeira e são removidos de vez após 30 dias. Você pode excluir sua conta no App a qualquer momento (Perfil &gt; Conta &gt; Excluir conta). Isso apaga na hora e de forma permanente seu login, perfil, preferências, tarefas, notas, etiquetas, lembretes, visualizações salvas, locais, anexos, comentários, feedback ainda não publicado, integrações e dispositivos registrados. Feedback já publicado como issue pública no GitHub permanece lá, por não ter nome, e-mail nem id de conta; para pedir a remoção de um, escreva para <a href="mailto:rmsmaster2@gmail.com">rmsmaster2@gmail.com</a> com o link da issue. Seções e cadernos seus que têm outro editor passam para o editor mais antigo, com os itens que você criou neles, para que os colaboradores não percam o trabalho compartilhado. Cópias nos nossos backups de rotina são sobrescritas em até 30 dias. Se você não consegue abrir o App, peça a exclusão em <a href="https://reinaldomoreira.github.io/do-it-public/delete-account/pt-BR.html">reinaldomoreira.github.io/do-it-public/delete-account/pt-BR.html</a>; concluímos pedidos verificados em até 30 dias. Relatórios de falha são guardados por 90 dias pelo Firebase Crashlytics. Os dados de eventos das estatísticas de uso são guardados pelo período definido nas nossas configurações do Google Analytics (no máximo 14 meses); relatórios agregados podem ser guardados por mais tempo. Registros de requisições dos provedores são guardados pelo prazo que cada provedor de hospedagem define.</p>
+
+<h2>5. Seus direitos e escolhas</h2>
+<p>Pela LGPD e, quando aplicável, pelo GDPR e outras leis, você pode pedir acesso, correção, portabilidade ou exclusão dos seus dados, saber quais provedores os processam e revogar o consentimento. No App você pode exportar seus dados (Perfil &gt; Backup: Exportar para arquivo ou para o Google Drive, e Exportar arquivos para os anexos), excluir sua conta, desligar as estatísticas de uso e revogar o acesso à localização, ao microfone, à câmera, ao Google e às integrações. Enviamos cópias do feedback que você mandou mediante pedido. Para o resto, escreva para <a href="mailto:rmsmaster2@gmail.com">rmsmaster2@gmail.com</a>.</p>
+
+<h2>6. Transferências internacionais</h2>
+<p>Nossos provedores podem processar dados fora do seu país, inclusive nos Estados Unidos. Quando a lei exige, usamos salvaguardas adequadas, como as cláusulas contratuais padrão dos provedores.</p>
+
+<h2>7. Segurança</h2>
+<p>Todos os dados trafegam por conexões criptografadas (HTTPS). No backend, regras de acesso limitam cada registro ao dono e às pessoas com quem ele foi compartilhado. Sessões de login e chaves ficam no armazenamento seguro do dispositivo. Nenhum meio de transmissão ou armazenamento é totalmente seguro.</p>
+
+<h2>8. Crianças</h2>
+<p>O Serviço é um app de produtividade geral e não é destinado a menores de 16 anos. Se soubermos que coletamos dados de uma criança sem o consentimento exigido por lei, vamos apagá-los.</p>
+
+<h2>9. Alterações</h2>
+<p>Publicaremos qualquer atualização nesta página com uma nova data de "Última atualização".</p>
+
+<h2>10. Contato</h2>
+<p>Reinaldo Moreira – <a href="mailto:rmsmaster2@gmail.com">rmsmaster2@gmail.com</a></p>
+</body>
+</html>
